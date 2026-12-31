@@ -39,5 +39,5 @@ spec:
           - name: runtime_platforms
             value: "{{ item.runtime_platforms }}"
         withItems:
-        - { repo: 'ghcr.io/osscontainertools/kaniko', tag: 'v1.24.1', name_override: kaniko-executor, runtime_platforms: [linux/amd64, linux/arm64] }
+        - { repo: 'ghcr.io/osscontainertools/kaniko', tag: 'v1.29.4', name_override: kaniko-executor, runtime_platforms: [linux/amd64, linux/arm64] }
 
